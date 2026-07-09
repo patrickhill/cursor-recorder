@@ -1,0 +1,23 @@
+{
+  "name": "cursor-recorder",
+  "version": "0.1.0",
+  "description": "Scripted real-cursor demo recorder for macOS: drive the actual system pointer through a browser page with Playwright-measured coordinates, record with screencapture, crop with ffmpeg.",
+  "type": "module",
+  "private": true,
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "src",
+    "engine"
+  ],
+  "os": [
+    "darwin"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "playwright-core": "^1.60.0"
+  }
+}
