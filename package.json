@@ -11,9 +11,10 @@
     "src",
     "engine"
   ],
-  "os": [
-    "darwin"
-  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/patrickhill/cursor-recorder.git"
+  },
   "engines": {
     "node": ">=20"
   },
